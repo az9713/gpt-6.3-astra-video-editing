@@ -37,6 +37,22 @@ The first proposal contained 13 excerpts. A finishing pass adjusted the selectio
 
 The public site uses YouTube’s embedded player. The five-minute MP4, source media, transcripts, subtitles and extracted video frames remain outside this repository. The local render also includes audio adjustments, separate picture edits and credits that a YouTube preview cannot reproduce.
 
+## Explore the other three pages
+
+*Click a screenshot to open the corresponding page.*
+
+### How it was cut
+
+[![Open the selection guide to see how Astra chose and reordered scenes](assets/selection.png)](https://az9713.github.io/gpt-6.3-astra-video-editing/selection.html)
+
+### Evaluation
+
+[![Open the editorial evaluation and judge which mathematics belonged in the cut](assets/review.png)](https://az9713.github.io/gpt-6.3-astra-video-editing/review.html)
+
+### Project files
+
+[![Open the project file viewer to inspect the edit lists, scripts and artwork](assets/files.png)](https://az9713.github.io/gpt-6.3-astra-video-editing/files.html)
+
 ## Attribution
 
 - **[Creator Magic — GPT-6.3 Astra Persistent Mode: I Ran It Overnight](https://www.youtube.com/watch?v=SRUtyfs-cD8&t=2s)** inspired the experiment.
