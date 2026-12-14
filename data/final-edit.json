@@ -1,0 +1,104 @@
+{
+  "fps": 24,
+  "clips": [
+    {
+      "source_in": 0,
+      "source_out": 25.70833,
+      "first_frame": 0,
+      "frames": 617,
+      "at": 0.0
+    },
+    {
+      "source_in": 36.45,
+      "source_out": 46.03333,
+      "first_frame": 617,
+      "frames": 230,
+      "at": 25.70833
+    },
+    {
+      "source_in": 199.23,
+      "source_out": 238.31333,
+      "first_frame": 847,
+      "frames": 938,
+      "at": 35.29167
+    },
+    {
+      "source_in": 265.7,
+      "source_out": 309.65833,
+      "first_frame": 1785,
+      "frames": 1055,
+      "at": 74.375
+    },
+    {
+      "source_in": 316.85,
+      "source_out": 332.01667,
+      "first_frame": 2840,
+      "frames": 364,
+      "at": 118.33333
+    },
+    {
+      "source_in": 339.15,
+      "source_out": 345.35833,
+      "first_frame": 3204,
+      "frames": 149,
+      "at": 133.5
+    },
+    {
+      "source_in": 351.3,
+      "source_out": 360.38333,
+      "first_frame": 3353,
+      "frames": 218,
+      "at": 139.70833
+    },
+    {
+      "source_in": 374.9,
+      "source_out": 386.94167,
+      "first_frame": 3571,
+      "frames": 289,
+      "at": 148.79167
+    },
+    {
+      "source_in": 396.5,
+      "source_out": 416.54167,
+      "first_frame": 3860,
+      "frames": 481,
+      "at": 160.83333
+    },
+    {
+      "source_in": 492.38,
+      "source_out": 502.63,
+      "first_frame": 4341,
+      "frames": 246,
+      "at": 180.875
+    },
+    {
+      "source_in": 511.1,
+      "source_out": 541.68333,
+      "first_frame": 4587,
+      "frames": 734,
+      "at": 191.125
+    },
+    {
+      "source_in": 93.98,
+      "source_out": 110.48,
+      "first_frame": 5321,
+      "frames": 396,
+      "at": 221.70833
+    },
+    {
+      "source_in": 615.8,
+      "source_out": 658.34167,
+      "first_frame": 5717,
+      "frames": 1021,
+      "at": 238.20833
+    },
+    {
+      "source_in": 1072.8,
+      "source_out": 1086.3,
+      "first_frame": 6738,
+      "frames": 324,
+      "at": 280.75
+    }
+  ],
+  "credit_frames": 138
+}

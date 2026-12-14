@@ -1,0 +1,159 @@
+{
+  "video": "KO5hmXEx48I",
+  "duration": 1114,
+  "kept": [
+    {
+      "title": "A professor at twenty",
+      "role": "Opening",
+      "note": "Three ages establish how quickly Erik moved from school to MIT. Ending on the appointment makes the next question about the person who helped him get there."
+    },
+    {
+      "title": "The other Demaine",
+      "role": "Introduction",
+      "note": "Martin’s background in glass and design gives the film a second protagonist. Without this introduction, a father attending university classes could look like a chaperone rather than a future collaborator."
+    },
+    {
+      "title": "A classroom on wheels",
+      "role": "Setting",
+      "note": "The bus, craft sales and libraries show how the family made self-directed learning possible. Spending 39 seconds here lets us see a specific choice Martin made when Erik began learning on his own."
+    },
+    {
+      "title": "From games to algebra",
+      "role": "Motivation",
+      "note": "A wish to build better games gives Erik a reason to study algebra. The puzzle business then puts father and son on the same side of a design problem. This is the longest passage in the cut."
+    },
+    {
+      "title": "Getting into Dalhousie",
+      "role": "Obstacle",
+      "note": "The lack of a transcript turns an age statistic into an obstacle. Martin sitting in class with Erik sets up the later image of the two of them working at MIT."
+    },
+    {
+      "title": "The attention span",
+      "role": "Character",
+      "note": "Six seconds give Erik a chance to challenge the prodigy label. His explanation also invites the viewer to reconsider the opening list of accomplishments."
+    },
+    {
+      "title": "The move to Waterloo",
+      "role": "Transition",
+      "note": "This short geographical transition puts Erik at the university where the folding research takes shape. It avoids a second account of the bachelor’s degree."
+    },
+    {
+      "title": "Folding becomes research",
+      "role": "Turning point",
+      "note": "The thesis connects an interest in making things to a research program. It also gives the following questions a name, computational origami."
+    },
+    {
+      "title": "What can paper do?",
+      "role": "Definition",
+      "note": "The film asks what is possible, where to crease and whether a procedure can find those creases. Those are distinct questions. They explain what computation contributes to origami."
+    },
+    {
+      "title": "One sheet, one cut",
+      "role": "Question",
+      "note": "Setting a precise constraint gives viewers a puzzle they can attempt before hearing the answer. The pause between question and answer matters even in a short edit."
+    },
+    {
+      "title": "From a star to a theorem",
+      "role": "Payoff",
+      "note": "The swan tests the intuition built by the star. The general result then names Erik, Martin and Anna Lubiw together. The local edit adds a worked diamond example during this passage."
+    },
+    {
+      "title": "Two offers from MIT",
+      "role": "Reordered",
+      "note": "The two speakers tell the hiring story themselves. Moving this early interview after the joint result gives Martin’s offer a concrete explanation. The viewer has just seen an example of their research."
+    },
+    {
+      "title": "Curves in the museum",
+      "role": "Visual evidence",
+      "note": "The sculpted paper shows what a curved crease does to a flat sheet. The museum work brings Martin’s artistic training back into the story and makes collaboration visible."
+    },
+    {
+      "title": "A shared identity",
+      "role": "Closing",
+      "note": "The closing reflection revisits the opening distinction between artist and mathematician. The narrator quotes Erik here. The local edit ends with additional workshop footage and credits."
+    }
+  ],
+  "omitted": [
+    {
+      "title": "The MacArthur award",
+      "note": "The appointment already establishes the extraordinary timeline. Another distinction delays Martin’s entrance."
+    },
+    {
+      "title": "A preview of the partnership",
+      "note": "The preview gives away both the hiring story and a theorem that the short version cannot develop. The interview survives elsewhere."
+    },
+    {
+      "title": "Two career profiles",
+      "note": "Martin’s glassmaking history and the broader research survey give each man an independent career. The edit gives up that background to reach the school bus sooner."
+    },
+    {
+      "title": "Brief returns to school",
+      "note": "The classroom anecdotes add humor but repeat the contrast with independent study. The edit moves directly from libraries to a reason to learn programming."
+    },
+    {
+      "title": "Why university?",
+      "note": "This transition explains why the textbooks ran out. Losing it makes the jump to university admissions abrupt. It is a candidate for restoration."
+    },
+    {
+      "title": "Meeting older classmates",
+      "note": "Peer acceptance resolves a social question. The shorter version spends the next six seconds on Erik’s assessment of his own ability."
+    },
+    {
+      "title": "The degree, again",
+      "note": "The opening already tells us his age at graduation. The second mention contributes little before the move to Waterloo."
+    },
+    {
+      "title": "Graduate milestones",
+      "note": "The master’s degree and advisers add context. Skipping them keeps the move and the research topic adjacent, at the cost of some academic history."
+    },
+    {
+      "title": "Thesis honors",
+      "note": "The prizes establish recognition. The next passage lets viewers judge the intellectual problem for themselves."
+    },
+    {
+      "title": "Applications and the MIT recap",
+      "note": "Solar panels and stents show why folding matters outside mathematics. Including both applications and the repeated MIT chronology would delay the first complete puzzle."
+    },
+    {
+      "title": "The history of the puzzle",
+      "note": "The historical aside would interrupt the interval between the challenge and its solution. Readers interested in its origins can follow the research links."
+    },
+    {
+      "title": "The carpenter’s ruler",
+      "note": "A hinged chain poses a separate problem about continuous motion. It needs its own rules and proof idea. The cut returns to the two collaborators instead."
+    },
+    {
+      "title": "Glass and an interview",
+      "note": "The first draft kept Erik’s later description of computational origami. The final cut uses the earlier sequence of testable questions and loses some of Erik’s own voice."
+    },
+    {
+      "start": 706.1,
+      "title": "Flattening a surface",
+      "note": "A second problem begins with a new constraint. The surface must flatten continuously without tearing, stretching or passing through itself. The short film never sets up these rules."
+    },
+    {
+      "start": 774.6,
+      "title": "The obstruction at a vertex",
+      "note": "The earlier cases and the difficulty near a vertex supply the motivation for infinitely many creases. Just keeping the answer would erase the reason for it."
+    },
+    {
+      "start": 844.1,
+      "title": "Infinitely many creases",
+      "note": "The largest mathematical loss. Strips narrow toward vertices in a limiting construction. A math-first cut could pair this passage with the setup and name all seven authors."
+    },
+    {
+      "start": 929.4,
+      "title": "Work beyond folding",
+      "note": "Games, refolding and programmable matter demonstrate breadth. Each would require another explanation after the sculpture sequence has already supplied an ending."
+    },
+    {
+      "start": 1037.1,
+      "title": "Puzzle fonts and performance",
+      "note": "The typefaces echo the childhood puzzle company. This is an alternative closing image, but it would introduce another medium in the last few seconds."
+    },
+    {
+      "title": "Closing narration and credits",
+      "note": "The final summary repeats the partnership theme. Some workshop pictures and closing music return under the last reflection and credits. This map tracks the spoken passages."
+    }
+  ]
+}

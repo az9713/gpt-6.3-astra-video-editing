@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="dark" />
+    <title>Evaluation · Astra Cut Study</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/mark.svg" />
+    <script defer src="common.js"></script>
+    <script defer src="budget.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header></header>
+    <main id="main">
+      <article class="article">
+        <div class="kicker">Editorial review &nbsp; / &nbsp; 02</div>
+        <h1>Was the right mathematics kept?</h1>
+        <p class="lead">
+          The cut makes a persuasive case for how a father and son became collaborators. A viewer could
+          still come away thinking their work ended with scissors and paper.
+        </p>
+        <section>
+          <h2>Three ways to judge this cut</h2>
+          <h3>Can a viewer explain Martin’s role?</h3>
+          <p>
+            The hiring interview gains force when it follows a theorem credited to both Demaines and Anna
+            Lubiw. In <a href="https://news.mit.edu/2003/demaine-0226">Erik’s account to MIT</a>, Martin was
+            the one who remembered the puzzle. That detail would have made his intellectual contribution
+            even clearer. The original film’s early interview and the
+            <a href="index.html#keep-12">reordered interview</a> use the same words. The evidence the viewer
+            brings to them changes.
+          </p>
+          <h3>Can a viewer state a result precisely?</h3>
+          <p>
+            Someone who remembers only the star has seen a trick. A viewer who can distinguish an arbitrary
+            polygonal outline from a smooth curve has understood the scope of the result. The cut states the
+            generalization and <a href="selection.html#diagram">illustrates one case</a>. It leaves the
+            proof out. One test would be to ask whether the same method could cut two disconnected stars
+            from a single sheet.
+          </p>
+          <h3>Where does the story jump?</h3>
+          <p>
+            The puzzle company leads straight into the difficulty of applying to university without grades.
+            The connection can be inferred, but
+            <a href="index.html#omit-5">roughly seven omitted seconds</a> explain why Erik wanted to enroll.
+            That is the first small repair I would test. The bigger tradeoff is which theorem to feature.
+          </p>
+        </section>
+        <section id="infinity">
+          <h2>The hard omission</h2>
+          <p>
+            Can you flatten a closed polyhedral surface while preserving distances along the surface and
+            avoiding crossings throughout the motion? In a model allowing
+            <strong>countably infinitely many creases</strong>, the answer is yes for every finite
+            polyhedral manifold in three dimensions. The construction uses parallel slices accumulating at
+            the vertices. It does not establish the same claim under a finite-crease restriction.
+          </p>
+          <p>
+            The <a href="https://erikdemaine.org/papers/FlatteningCountable_CGTA/">2021 paper</a> credits
+            Zachary Abel, Erik Demaine, Martin Demaine, Jason S. Ku, Jayson Lynch, Jin-ichi Itoh and Chie
+            Nara. A version that brought this theorem back should credit the whole team and distinguish the
+            model from ordinary physical folding.
+          </p>
+          <p>
+            Inspect the source in three parts. <a href="index.html#omit-14">Rules of the problem</a> ·
+            <a href="index.html#omit-15">Why vertices matter</a> ·
+            <a href="index.html#omit-16">The limiting idea</a>
+          </p>
+        </section>
+        <section id="budget">
+          <h2>Find 58 seconds</h2>
+          <p>
+            Imagine restoring three passages on flattening. This rough assembly would spend 30 seconds on
+            the rules (11:53–12:23), 18 on successively smaller regions (14:14–14:32) and 10 on the result
+            (14:49–14:59). Which of the retained scenes would you give up?
+          </p>
+          <div class="box experiment">
+            <div class="linehead">
+              <strong>Choose scenes to remove</strong><button id="clear" class="link">Reset</button>
+            </div>
+            <div class="meter"><div id="gauge"></div></div>
+            <p id="budgettext" aria-live="polite">Loading edit times…</p>
+            <div id="choices"></div>
+          </div>
+          <p class="caption">
+            This calculation uses the exact frame counts for removed scenes and 58 seconds for the proposed
+            addition. It does not alter the published sequence or play any media. Actual dialogue
+            boundaries, a transition and proper credits for the result would need a new editing pass.
+          </p>
+          <p>
+            <strong>One possible exchange.</strong> Give up the sculptures, the attention-span aside and the
+            Waterloo move. That frees 1,388 frames, four frames short of 58 seconds. A tiny trim would close
+            the gap. What replaces the evidence of Martin’s artistic contribution? The arithmetic is easier
+            than the editorial decision.
+          </p>
+        </section>
+        <section id="limits">
+          <h2>What this experiment establishes</h2>
+          <p>
+            One model-assisted edit reached the requested duration, preserved a coherent family story and
+            gave viewers a mathematical question with an answer. The time reduction is measurable. How much
+            a viewer learned is still an open question. No audience test, independent human-editor baseline
+            or blind scoring was performed.
+          </p>
+          <p>
+            A follow-up could randomly assign viewers to a family-first or theorem-first cut of equal
+            length. Ask them to identify Martin’s research contribution, state the permitted operations in
+            one theorem and recall a limitation the next day. Score the answers without revealing which edit
+            each viewer saw.
+          </p>
+        </section>
+        <a href="index.html#keep-11">Return to the fold-and-cut decision →</a>
+      </article>
+    </main>
+    <footer></footer>
+  </body>
+</html>

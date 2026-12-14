@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="dark" />
+    <title>How footage was selected · Astra Cut Study</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/mark.svg" />
+    <script defer src="common.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header></header>
+    <main id="main">
+      <article class="article">
+        <div class="kicker">Editorial method &nbsp; / &nbsp; 01</div>
+        <h1>How footage made the cut</h1>
+        <p class="lead">
+          Martin goes to class with his twelve-year-old son. Years later, MIT offers them both jobs. The
+          first scene makes the second one mean more. That relationship is the organizing idea behind this
+          cut.
+        </p>
+        <div class="box">
+          <strong>Try the edit</strong>
+          <p>
+            Compare <a href="index.html#keep-5">the classroom</a>,
+            <a href="index.html#keep-11">the joint theorem</a> and
+            <a href="index.html#keep-12">the two offers</a>. They occur in that order in the cut. In
+            Turing’s documentary, the interview comes first.
+          </p>
+        </div>
+        <section id="evidence">
+          <h2>What the editor had to work with</h2>
+          <p>
+            The brief specified a film and a running time. It left open whether to tell a family story,
+            teach a theorem or survey Erik’s work. The editing pass supplied an additional direction to
+            GPT-6.3 Astra. Follow father and son, develop a mathematical idea and give the story an ending.
+            Preserve the speakers’ natural pace.
+          </p>
+          <p>
+            Astra proposed <a href="files.html#draft">13 passages</a> using the English captions and
+            approximate word timings. The finishing pass compared that plan with sampled frames, the audio
+            waveform and the research record. It changed the order and content, then adjusted speech
+            boundaries and pictures separately. The result has <a href="files.html#final">14 passages</a>.
+          </p>
+          <p>
+            <strong>What is documented?</strong> The two time lists and rendering code record what changed.
+            The explanations below and beside the timeline are retrospective editorial analysis. No numeric
+            importance scores were recorded. The 19 omission labels were added for this site to make long
+            gaps easier to inspect.
+          </p>
+        </section>
+        <section id="criteria">
+          <h2>Four tests for keeping a passage</h2>
+          <h3>1. What becomes harder to understand if it disappears?</h3>
+          <p>
+            <a href="index.html#keep-4">Games and algebra</a> gets 44 seconds. Without it, programming
+            ability looks like another inexplicable milestone. With it, the viewer can follow a child’s
+            desire to improve a game all the way to a reason to learn algebra. The minutes on the bus also
+            establish how he could follow that interest.
+          </p>
+          <h3>2. Has the viewer already learned this?</h3>
+          <p>
+            The opening carries the ages at enrollment, graduation and appointment.
+            <a href="index.html#omit-7">A later account of the bachelor’s degree</a> repeats one of them.
+            Cutting that repetition leaves room for
+            <a href="index.html#keep-6">Erik’s description of his attention span</a>, which complicates the
+            premise of the opening.
+          </p>
+          <h3>3. Does the mathematics still have its assumptions?</h3>
+          <p>
+            <a href="index.html#keep-10">The challenge</a> allows repeated flat folds and just one straight
+            cut. Then <a href="index.html#keep-11">the answer</a> generalizes from familiar silhouettes to
+            arbitrary finite straight-line patterns. A shortcut straight to the answer could suggest that
+            curved outlines are included. The restriction to straight segments is essential.
+          </p>
+          <h3>4. Can a scene do two jobs?</h3>
+          <p>
+            <a href="index.html#keep-13">The curved sculptures</a> make the difference between straight and
+            curved creases visible. They also bring Martin’s artistic experience back into the story. The
+            museum piece closes a thread opened nearly four minutes earlier. See
+            <a href="https://www.moma.org/collection/works/110195">MoMA’s collection record</a>.
+          </p>
+        </section>
+        <section id="revision">
+          <h2>From first assembly to final cut</h2>
+          <p>
+            The interview row shows position in the sequence. The other rows compare durations to a tenth of
+            a second.
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Passage</th>
+                <th>Draft</th>
+                <th>Final</th>
+                <th>Effect</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Opening</td>
+                <td>11.4s</td>
+                <td>25.7s</td>
+                <td>The opening now reaches MIT.</td>
+              </tr>
+              <tr>
+                <td>MIT offers</td>
+                <td>3rd</td>
+                <td>12th</td>
+                <td>A joint result precedes the hiring story.</td>
+              </tr>
+              <tr>
+                <td>Attention span to Waterloo</td>
+                <td>21.4s</td>
+                <td>15.3s</td>
+                <td>Two passages skip a repeated degree.</td>
+              </tr>
+              <tr>
+                <td>Origami questions</td>
+                <td>0s</td>
+                <td>20.0s</td>
+                <td>Defines the field before the example.</td>
+              </tr>
+              <tr>
+                <td>Later interview</td>
+                <td>24.6s</td>
+                <td>0s</td>
+                <td>Less first-person explanation.</td>
+              </tr>
+              <tr>
+                <td>Credits</td>
+                <td>5.3s</td>
+                <td>5.8s</td>
+                <td>The last shot carries attribution.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            Splitting the Waterloo passage, adding the questions and removing the later interview changes
+            the count from 13 to 14. <a href="index.html#omit-13">Inspect the omitted interview</a> to judge
+            whether Erik’s voice would have been worth keeping.
+          </p>
+        </section>
+        <section id="finish">
+          <h2>Where exactly does the cut fall?</h2>
+          <p>
+            A caption can straddle two sentences. The timing script aligns the words in two caption tracks,
+            ignoring differences in punctuation and spelling. Where the tracks disagree it interpolates a
+            time. A waveform check locates a quiet gap between phrases. A frame check catches pictures that
+            change before the speaker does.
+          </p>
+          <div class="box">
+            <h3>One worked boundary</h3>
+            <p>
+              The source question starts around 492.60 seconds. The selected audio begins at 492.38 and ends
+              at 502.63. At 24 fps, those 10.25 seconds occupy 246 frames. They start at frame 4,341 of the
+              cut, or 03:00.875. <a href="index.html#keep-10">Inspect this passage</a>.
+            </p>
+          </div>
+          <p>
+            During the next answer the picture starts 0.62 seconds later in the source than the speech. The
+            last star diagram holds for one second to avoid a flash of the next topic, a carpenter’s ruler.
+            At the interview the mix raises both speakers by about 8 dB, bringing the quieter recording
+            closer to the surrounding narration.
+          </p>
+          <p>
+            The timeline tracks the spoken selections. Workshop footage returns under the closing quote, and
+            the original music carries into the end titles. The render uses 7,062 frames of selected
+            passages and 138 frames of credits. That makes exactly 7,200 frames at 24 fps.
+          </p>
+          <p>
+            YouTube previews request whole-second boundaries rounded outward. Keyframes can shift the start.
+            A preview shows the original footage, so the replacement diagram, gain changes, holds and final
+            mix are only represented here in the documentation.
+            <a href="https://developers.google.com/youtube/player_parameters">YouTube player parameters</a>.
+          </p>
+        </section>
+        <section id="diagram">
+          <h2>What the edit adds</h2>
+          <p>
+            This original illustration appears over the proof discussion in the local version. Fold a square
+            in half twice. Cut across the corner shared by both folds. Unfold the larger piece to reveal a
+            diamond-shaped hole.
+          </p>
+          <a href="assets/fold.png"
+            ><img
+              src="assets/fold.png"
+              alt="Two perpendicular folds bring four layers together. One diagonal cut across the folded corner makes a diamond when opened."
+          /></a>
+          <p>
+            This example verifies one shape. The
+            <a href="https://erikdemaine.org/foldcut/">general theorem</a> requires a way to align all the
+            requested segments on a cut line while keeping the sheet flat-foldable. That is the part the
+            example cannot prove.
+          </p>
+        </section>
+        <a class="more" href="review.html"><span>What did the cut sacrifice?</span>Read the evaluation →</a>
+      </article>
+    </main>
+    <footer></footer>
+  </body>
+</html>

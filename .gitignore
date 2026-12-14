@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/*.html
+!/*.css
+!/*.js
+!/assets/
+!/assets/mark.svg
+!/assets/crane.svg
+!/assets/fold.png
+!/data/
+!/data/final-edit.json
+!/data/draft.json
+!/data/decisions.json
+!/pipeline/
+!/pipeline/*.py

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="dark" />
+    <title>The five-minute cut · Astra Cut Study</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/mark.svg" />
+    <script defer src="common.js"></script>
+    <script defer src="room.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header></header>
+    <main id="main">
+      <div class="wrap">
+        <section class="heading">
+          <div>
+            <div class="kicker">GPT-6.3 ASTRA &nbsp; / &nbsp; VIDEO EDITING</div>
+            <h1>The five-minute cut</h1>
+          </div>
+          <div class="stats">
+            <div><small>Source</small>18:34</div>
+            <span>→</span>
+            <div class="mint"><small>Final cut</small>05:00</div>
+            <div><small>Shorter</small>73.1%</div>
+          </div>
+        </section>
+        <div class="desk" id="desk">
+          <section class="monitor" aria-label="Source video">
+            <div id="screen">
+              <div class="poster">
+                <div class="postertext">
+                  <div class="eyebrow">A FILM BY TURING</div>
+                  <div class="subject">Erik &amp; Martin<br />Demaine</div>
+                  <button class="primary" id="watch" disabled><i class="play"></i>Play excerpt</button>
+                </div>
+              </div>
+            </div>
+            <div class="under">
+              <button id="full"><i class="play"></i>Full film <span>18:34</span></button>
+              <a
+                id="external"
+                target="_blank"
+                rel="noopener"
+                href="https://www.youtube.com/watch?v=KO5hmXEx48I"
+                >Open on YouTube ↗</a
+              >
+            </div>
+          </section>
+          <section class="panel" aria-label="Editorial decision">
+            <div class="bar">
+              <span id="kind" class="tag">Kept</span><span id="count"></span>
+              <div class="arrows">
+                <button id="prev" aria-label="Previous decision">←</button
+                ><button id="next" aria-label="Next decision">→</button>
+              </div>
+            </div>
+            <div id="story" aria-live="polite">Loading decisions…</div>
+            <div class="panelbottom">
+              <button class="link" id="playnow">Play excerpt</button
+              ><a href="selection.html">Selection guide ↗</a>
+            </div>
+          </section>
+        </div>
+        <section class="timeline" aria-label="Interactive timelines">
+          <div class="linehead">
+            <h2>Timeline</h2>
+            <div class="key"><span>Kept</span><span>Omitted</span><span>Credits</span></div>
+          </div>
+          <div class="lane">
+            <b>Source</b>
+            <div class="track" id="original"></div>
+            <span>18:34</span>
+          </div>
+          <div class="lane">
+            <b>Final cut</b>
+            <div class="track" id="cut"></div>
+            <span>05:00</span>
+          </div>
+          <div class="hint" id="hint">
+            Select a range to inspect the decision. Each row uses its own time scale.
+          </div>
+        </section>
+        <p class="caption">
+          The map follows the spoken excerpts. Play one passage at a time in Turing’s YouTube video. Preview
+          boundaries are approximate. The local cut also has picture edits, a diagram and credits.
+        </p>
+        <section class="listsection" id="list">
+          <div class="linehead">
+            <h2>Edit decisions</h2>
+            <div id="filters" class="filters">
+              <button data-mode="kept" aria-pressed="true">Kept · 14</button
+              ><button data-mode="lost" aria-pressed="false">Omitted · 19</button
+              ><button data-mode="all" aria-pressed="false">Source order</button>
+            </div>
+          </div>
+          <div class="row labels">
+            <span>ID</span><span>Passage</span><span>Source time</span><span>In cut</span><span>Length</span
+            ><span>Play</span>
+          </div>
+          <div id="rows"></div>
+        </section>
+        <a class="more" href="selection.html"
+          ><span>How did Astra decide what to keep?</span> <span>Read the selection guide →</span></a
+        >
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

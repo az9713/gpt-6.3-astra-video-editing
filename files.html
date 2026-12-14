@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="dark" />
+    <title>Project files and credits · Astra Cut Study</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/mark.svg" />
+    <script defer src="common.js"></script>
+    <script defer src="files.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header></header>
+    <main id="main">
+      <article class="article">
+        <div class="kicker">Project files &nbsp; / &nbsp; 03</div>
+        <h1>Inside the edit</h1>
+        <p class="lead">
+          Read the two edit lists, inspect the code that produced the local film and trace the claims back
+          to their sources. All public files are viewable here.
+        </p>
+        <section id="viewer">
+          <h2>File viewer</h2>
+          <div class="linehead">
+            <select aria-label="Choose a file" id="pick">
+              <option value="final">Final edit · 14 passages</option>
+              <option value="draft">Astra draft · 13 passages</option>
+              <option value="decisions">Editorial notes · 33 decisions</option>
+              <option value="timeline">timeline.py · cuts and chapters</option>
+              <option value="sync">sync.py · word alignment</option>
+              <option value="subs">subs.py · subtitle breaks</option>
+              <option value="audio">audio.py · audio mixing</option>
+              <option value="graphics">graphics.py · theorem and end card</option>
+              <option value="render">render.py · picture and assembly</option>
+              <option value="verify">verify.py · quality checks</option>
+              <option value="crane">Original crane artwork</option>
+              <option value="fold">Fold-and-cut diagram</option></select
+            ><a id="raw" href="data/final-edit.json">Open file ↗</a>
+          </div>
+          <p id="desc"></p>
+          <div id="file"></div>
+        </section>
+        <section id="pipeline">
+          <h2>Reproducing the render</h2>
+          <p>
+            The public project includes the edit instructions, original diagram and Python scripts. The
+            scripts are specific to the timing of this source. They do not obtain media or choose new cuts.
+            You can inspect all the decisions on the site without running anything.
+          </p>
+          <p>
+            For a local rebuild, work in a disposable copy of the repository and supply media and captions
+            you have permission to use. The scripts overwrite generated files. The original setup used
+            Windows, Python 3.13, NumPy, Pillow, FFmpeg and FFprobe. The graphics script reads the Windows
+            Georgia and Segoe UI fonts. The encoder tries NVENC before falling back to libx264.
+          </p>
+          <p>
+            Place a matching English 18:34 source titled <code>source.mp4</code> and the English JSON3
+            tracks <code>source.en.json3</code> and <code>source.en-orig.json3</code> inside
+            <code>pipeline/</code>. The latter supplies word timings. From the repository root, run the
+            commands below.
+          </p>
+          <pre>
+ffmpeg -y -loglevel error -i pipeline/source.mp4 -vn -ar 48000 -ac 2 -c:a pcm_s16le pipeline/stereo.wav
+python -X utf8 pipeline/sync.py
+python -X utf8 pipeline/subs.py
+python pipeline/graphics.py
+python pipeline/audio.py
+python pipeline/render.py 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 mux
+python pipeline/verify.py</pre
+          >
+          <p>
+            The render check reads the stream durations, chapter count and subtitle format, decodes the film
+            and creates a contact sheet for visual inspection. The local export passed at 1920 × 1080, 24
+            fps, 300 seconds, with stereo audio, eight chapters and English captions. The export, contact
+            sheets and input tracks are excluded from this repository.
+          </p>
+        </section>
+        <section id="sources">
+          <h2>Credits and sources</h2>
+          <h3>Source documentary</h3>
+          <p>
+            <a href="https://www.youtube.com/watch?v=KO5hmXEx48I&amp;t=28s"
+              >Turing · From Child Prodigy to Starting An Entirely New Field of Mathematics</a
+            >
+            (18:34). The same video ID also appeared under
+            <em>Incredible Story of How a Single Dad Raised A Prodigy on Roads of America</em>. The
+            documentary, interviews, narration and soundtrack remain with their respective rights holders.
+          </p>
+          <h3>Inspiration</h3>
+          <p>
+            <a href="https://www.youtube.com/watch?v=SRUtyfs-cD8&amp;t=2s"
+              >Creator Magic · GPT-6.3 Astra Persistent Mode: I Ran It Overnight</a
+            >. This video prompted the experiment. No footage from it was used in the cut.
+          </p>
+          <h3>Primary references</h3>
+          <ul>
+            <li>
+              <a href="https://news.mit.edu/2003/demaine-0226">MIT’s interview with Erik Demaine</a> on his
+              childhood, his father’s role and the hiring story.
+            </li>
+            <li>
+              <a href="https://erikdemaine.org/foldcut/">Erik Demaine’s fold-and-cut page</a> for the
+              theorem, coauthors and straight-skeleton construction.
+            </li>
+            <li>
+              <a href="https://www.moma.org/collection/works/110195"
+                >MoMA · Computational Origami, 2003–07</a
+              >
+              for the joint artwork.
+            </li>
+            <li>
+              <a href="https://erikdemaine.org/papers/FlatteningCountable_CGTA/"
+                >Abel and colleagues, Computational Geometry (2021)</a
+              >
+              for continuous flattening with countably many creases.
+            </li>
+          </ul>
+          <h3>Playback and privacy</h3>
+          <p>
+            The edit room loads a YouTube privacy-enhanced player only after a playback request. YouTube
+            receives the request and handles playback. The site has no analytics or sign-in. External links
+            open the original services. See
+            <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and
+            <a href="https://www.youtube.com/static?template=terms">YouTube’s terms</a>.
+          </p>
+          <p>
+            This is an independent editing study. No endorsement by the filmmakers, researchers, YouTube or
+            OpenAI is implied.
+          </p>
+        </section>
+      </article>
+    </main>
+    <footer></footer>
+  </body>
+</html>
