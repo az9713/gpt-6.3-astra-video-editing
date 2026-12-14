@@ -4,6 +4,10 @@
 
 What should survive when an 18-minute documentary has to fit into five minutes? GPT-6.3 Astra proposed an edit of Turing’s film about Erik and Martin Demaine. The finished cut follows a puzzle-making family from a converted school bus to a joint research career at MIT.
 
+*Click the screenshot to explore the edit scene by scene.*
+
+[![Open the interactive edit room showing Astra’s first scene and the original and edited timelines](assets/edit-room.png)](https://az9713.github.io/gpt-6.3-astra-video-editing/)
+
 | Source | Final runtime | Spoken passages | End credits | Reduction |
 | --- | --- | --- | --- | --- |
 | 18:34 | 05:00 | 14 totaling 04:54.25 | 5.75 seconds | 73.1% |
