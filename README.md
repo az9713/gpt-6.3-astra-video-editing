@@ -14,7 +14,7 @@ What should survive when an 18-minute documentary has to fit into five minutes? 
 2. **[Keep the puzzle](https://az9713.github.io/gpt-6.3-astra-video-editing/index.html#keep-10).** How much can one straight cut accomplish? Compare [the answer](https://az9713.github.io/gpt-6.3-astra-video-editing/index.html#keep-11) with the [original illustration added to the edit](https://az9713.github.io/gpt-6.3-astra-video-editing/selection.html#diagram).
 3. **[Question the omission](https://az9713.github.io/gpt-6.3-astra-video-editing/index.html#omit-16).** The cut drops a result about infinitely many creases. [Try to find 58 seconds](https://az9713.github.io/gpt-6.3-astra-video-editing/review.html#budget) to put it back.
 
-Select any range in the source or final timeline to read the commentary. Use **Play excerpt** for one passage, **Full film** for Turing’s original or **Open on YouTube** if the player is unavailable. The site does not automatically chain excerpts. Times in the player are approximate.
+Choose **Play scene** to watch one original YouTube excerpt, then **Next scene** to inspect the next decision. **Watch original film** opens Turing’s full 18:34 documentary in the player. The five-minute edit is presented as an interactive timeline, with each scene available separately. Preview times are approximate.
 
 ## Explore on GitHub Pages
 

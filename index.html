@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="color-scheme" content="dark" />
-    <title>The five-minute cut · Astra Cut Study</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Explore the five-minute edit · Astra Cut Study</title>
+    <link rel="stylesheet" href="style.css?v=2" />
     <link rel="icon" href="assets/mark.svg" />
     <script defer src="common.js"></script>
-    <script defer src="room.js"></script>
+    <script defer src="room.js?v=2"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -18,29 +18,42 @@
       <div class="wrap">
         <section class="heading">
           <div>
-            <div class="kicker">GPT-6.3 ASTRA &nbsp; / &nbsp; VIDEO EDITING</div>
-            <h1>The five-minute cut</h1>
+            <div class="kicker">GPT-6.3 Astra &nbsp; / &nbsp; Editing experiment</div>
+            <h1>What made the cut?</h1>
           </div>
           <div class="stats">
-            <div><small>Source</small>18:34</div>
-            <span>→</span>
-            <div class="mint"><small>Final cut</small>05:00</div>
+            <div><small>Original film</small>18:34</div>
+            <span aria-hidden="true">→</span>
+            <div class="mint"><small>Astra edit</small>05:00</div>
             <div><small>Shorter</small>73.1%</div>
           </div>
         </section>
+        <p class="intro">
+          We asked Astra to turn Turing’s 18-minute film about Erik and Martin Demaine’s origami research
+          into a five-minute story.
+          <br class="wide" />Use <strong>Play scene</strong> to watch one clip from the original film.
+          Choose <strong>Next scene</strong> to explore the edit at your own pace.
+        </p>
+        <div class="examples" role="group" aria-label="Example scenes">
+          <span>Try a scene</span>
+          <button data-example="keep-1"><b>Kept</b> The opening</button>
+          <button data-example="keep-12"><b>Moved</b> MIT interview</button>
+          <button data-example="omit-16"><b>Cut</b> Infinite creases</button>
+          <a href="#list">Browse all scenes ↓</a>
+        </div>
         <div class="desk" id="desk">
           <section class="monitor" aria-label="Source video">
             <div id="screen">
               <div class="poster">
                 <div class="postertext">
-                  <div class="eyebrow">A FILM BY TURING</div>
-                  <div class="subject">Erik &amp; Martin<br />Demaine</div>
-                  <button class="primary" id="watch" disabled><i class="play"></i>Play excerpt</button>
+                  <div class="eyebrow">ORIGINAL FILM</div>
+                  <div class="subject">Choose a scene</div>
+                  <button class="primary" id="watch" disabled><i class="play"></i>Play scene</button>
                 </div>
               </div>
             </div>
             <div class="under">
-              <button id="full"><i class="play"></i>Full film <span>18:34</span></button>
+              <button id="full" disabled>Watch original film · 18:34</button>
               <a
                 id="external"
                 target="_blank"
@@ -52,54 +65,93 @@
           </section>
           <section class="panel" aria-label="Editorial decision">
             <div class="bar">
-              <span id="kind" class="tag">Kept</span><span id="count"></span>
-              <div class="arrows">
-                <button id="prev" aria-label="Previous decision">←</button
-                ><button id="next" aria-label="Next decision">→</button>
+              <span id="kind" class="tag">Kept</span>
+              <span id="count"></span>
+              <button id="help" aria-expanded="false" aria-controls="instructions">How it works</button>
+            </div>
+            <div id="instructions" hidden>
+              <h2>Explore the edit</h2>
+              <p>
+                <strong>Play scene</strong> opens one excerpt in YouTube’s player. The five-minute film is
+                offline, so each scene plays separately.
+              </p>
+              <p>
+                <strong>Next scene</strong> steps through the 14 kept scenes in their new order. If you
+                choose a cut scene, it steps through the 19 omissions instead.
+              </p>
+              <p>
+                <strong>Compare the times</strong> to see where a scene moved. Try the MIT interview, which
+                shifts from 01:34 to 03:42.
+              </p>
+              <div class="tips">
+                <button id="try-example" class="link">Try the MIT interview →</button
+                ><a href="#list">Browse all scenes ↓</a>
               </div>
             </div>
-            <div id="story" aria-live="polite">Loading decisions…</div>
+            <div id="story" aria-live="polite">Loading scenes…</div>
             <div class="panelbottom">
-              <button class="link" id="playnow">Play excerpt</button
-              ><a href="selection.html">Selection guide ↗</a>
+              <button id="prev" disabled>← Previous</button>
+              <button id="next" disabled>Next scene →</button>
             </div>
           </section>
         </div>
-        <section class="timeline" aria-label="Interactive timelines">
+        <section class="timeline" id="compare" aria-label="Interactive timelines">
           <div class="linehead">
-            <h2>Timeline</h2>
-            <div class="key"><span>Kept</span><span>Omitted</span><span>Credits</span></div>
+            <h2>Compare the two versions</h2>
+            <div class="key"><span>Kept</span><span>Cut</span><span>Credits</span></div>
           </div>
-          <div class="lane">
-            <b>Source</b>
-            <div class="track" id="original"></div>
-            <span>18:34</span>
+          <p class="how">
+            Select a green block to find the same scene in both versions. Select a striped block to see what
+            was cut.
+          </p>
+          <div class="lanes">
+            <div class="lane">
+              <b>Original film</b>
+              <div class="track" id="original" role="group" aria-label="Scenes in original order"></div>
+              <span>18:34</span>
+            </div>
+            <div class="lane">
+              <b>Astra edit</b>
+              <div class="track" id="cut" role="group" aria-label="Scenes in the five-minute edit"></div>
+              <span>05:00</span>
+            </div>
+            <svg id="bridge" aria-hidden="true"><path /></svg>
           </div>
-          <div class="lane">
-            <b>Final cut</b>
-            <div class="track" id="cut"></div>
-            <span>05:00</span>
-          </div>
-          <div class="hint" id="hint">
-            Select a range to inspect the decision. Each row uses its own time scale.
-          </div>
+          <div class="hint" id="hint"></div>
+          <details>
+            <summary>How do I read the timelines?</summary>
+            <p>
+              Each row fills the same width, so a minute takes up more space in the shorter edit. Green
+              blocks appear in both versions. Striped blocks show what the edit left out. The purple block
+              marks the end credits.
+            </p>
+            <p>
+              The numbers follow the order of the 14 scenes in the edit. Try
+              <a href="#keep-12">scene 12</a>. The interview begins at 01:34 in the original, then moves to
+              03:42 in the edit, after the father and son have solved a problem together.
+            </p>
+            <p>
+              The rows track speech. The five-minute film itself is kept offline. YouTube plays each
+              selection separately with approximate boundaries.
+              <a href="selection.html#finish">See the changes to picture, sound and credits →</a>
+            </p>
+          </details>
         </section>
-        <p class="caption">
-          The map follows the spoken excerpts. Play one passage at a time in Turing’s YouTube video. Preview
-          boundaries are approximate. The local cut also has picture edits, a diagram and credits.
-        </p>
         <section class="listsection" id="list">
           <div class="linehead">
-            <h2>Edit decisions</h2>
+            <h2>Browse all scenes</h2>
             <div id="filters" class="filters">
               <button data-mode="kept" aria-pressed="true">Kept · 14</button
-              ><button data-mode="lost" aria-pressed="false">Omitted · 19</button
-              ><button data-mode="all" aria-pressed="false">Source order</button>
+              ><button data-mode="lost" aria-pressed="false">Cut · 19</button
+              ><button data-mode="all" aria-pressed="false">All · Original order</button>
             </div>
           </div>
+          <p class="how">
+            Choose a title to read the decision or press play to watch that scene in the original film.
+          </p>
           <div class="row labels">
-            <span>ID</span><span>Passage</span><span>Source time</span><span>In cut</span><span>Length</span
-            ><span>Play</span>
+            <span>Scene</span><span>Title</span><span>Original film</span><span>Astra edit</span
+            ><span>Length</span><span>Play</span>
           </div>
           <div id="rows"></div>
         </section>
